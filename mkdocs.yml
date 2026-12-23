@@ -1,0 +1,5 @@
+site_name: "Browser Canvas & PDF Watermarking Notes"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
